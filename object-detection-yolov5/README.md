@@ -1,7 +1,7 @@
 # YOLOv5 Object Detection & Vision Inspection Dashboard
 
 > A practical computer vision project built with YOLOv5, PyTorch, OpenCV and Streamlit for image-based object detection and visual inspection.
-
+> 
 ---
 
 ## 📌 About the Project
